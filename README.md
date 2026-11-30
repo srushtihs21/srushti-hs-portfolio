@@ -144,7 +144,7 @@ professional experience.
 
 ## 🌐 Live Portfolio
 
-[![Portfolio](https://img.shields.io/badge/Visit-My_Portfolio-blue?style=for-the-badge&logo=googlechrome)](https://srushtihs21.github.io/srushti-hs-portfolio/)
+[![Portfolio](file:///Users/srushtihs/Desktop/portfolio/index.html)
 
 Explore my personal portfolio to learn more about my technical skills, projects, education, leadership experience, and achievements.
 
