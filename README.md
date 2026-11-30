@@ -142,7 +142,7 @@ professional experience.
 - CSS
 - JavaScript
 
-**Live Website:** [file:///Users/srushtihs/Desktop/portfolio/index.html]
+**Live Website:** file:///Users/srushtihs/Desktop/portfolio/index.html
 
 ---
 
