@@ -144,7 +144,7 @@ professional experience.
 
 ## 🌐 Live Portfolio
 
-[Click here to view my portfolio](https://srushtihs21.github.io/srushti-hs-portfolio/)
+[Click here to view my portfolio](https://gleaming-moonbeam-6dc89f.netlify.app/)
 
 ## 👩‍💼 Leadership & Experience
 
