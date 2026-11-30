@@ -144,11 +144,7 @@ professional experience.
 
 ## 🌐 Live Portfolio
 
-[![Portfolio](file:///Users/srushtihs/Desktop/portfolio/index.html)
-
-Explore my personal portfolio to learn more about my technical skills, projects, education, leadership experience, and achievements.
-
----
+[Click here to view my portfolio](https://srushtihs21.github.io/srushti-hs-portfolio/)
 
 ## 👩‍💼 Leadership & Experience
 
